@@ -16,7 +16,7 @@ Welcome! This repository is a live directory of my **public GitHub repositories*
 ## Repository Overview
 
 <!-- REPOSITORIES:START -->
-**Total Public Repositories: 47**
+**Total Public Repositories: 49**
 
 | Repository | Description | Language | Stars | Last Updated |
 |---|---|---|---:|---|
@@ -47,6 +47,7 @@ Welcome! This repository is a live directory of my **public GitHub repositories*
 | [pawnplus-mysql-next](https://github.com/BngWiro/pawnplus-mysql-next) | Extended PawnPlus MySQL with some improvements. | - | 1 | 2026-11-04 |
 | [Phantom](https://github.com/BngWiro/Phantom) | YouTube alternative for mobile  | - | 1 | 2026-11-04 |
 | [PocketSAMP](https://github.com/BngWiro/PocketSAMP) | Standalone No-Root SA-MP 0.3.7 Server & MariaDB MySQL Runtime for Android (ARM64) | - | 1 | 2026-11-04 |
+| [pterodactyl-installer](https://github.com/BngWiro/pterodactyl-installer) | :bird: Unofficial installation scripts for Pterodactyl Panel | - | 0 | 2026-12-05 |
 | [Pterodactyl-panel](https://github.com/BngWiro/Pterodactyl-panel) | Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to end users. | - | 1 | 2026-11-04 |
 | [readme](https://github.com/BngWiro/readme) | No description | Python | 1 | 2026-11-12 |
 | [SA-Map-Studio](https://github.com/BngWiro/SA-Map-Studio) | The most comprehensive tool for mapping in GTA San Andreas, for both multiplayer and singleplayer. | - | 1 | 2026-11-16 |
@@ -57,6 +58,7 @@ Welcome! This repository is a live directory of my **public GitHub repositories*
 | [samp-query](https://github.com/BngWiro/samp-query) | Simple SA:MP/open.mp server query library for Node.js using GameDig with automatic fallback and clean JSON output. | - | 1 | 2026-11-04 |
 | [samp-textdraw-editor](https://github.com/BngWiro/samp-textdraw-editor) | No description | Pawn | 1 | 2026-11-04 |
 | [sampvoice-openmp](https://github.com/BngWiro/sampvoice-openmp) | Software Development Kit for implementing Pawn voice systems for open.mp servers.  | - | 1 | 2026-11-04 |
+| [sampx-plugins](https://github.com/BngWiro/sampx-plugins) | No description | - | 0 | 2026-12-04 |
 | [sloop](https://github.com/BngWiro/sloop) | ⛵ Self-hosted VPS control panel: browser SSH terminals with clean reattach, real-time multi-device session sync, mobile key bar, SFTP files, live metrics, and process/service/firewall management. Go + Next.js. | - | 1 | 2026-11-04 |
 | [snapgent-connector](https://github.com/BngWiro/snapgent-connector) | Free, open-source connector agent chatbot AI browser to many App via MCP. | - | 0 | 2026-11-19 |
 | [spawn-editor-SAMP-](https://github.com/BngWiro/spawn-editor-SAMP-) | IDE for open.mp and SA-MP development with SAMPCTL integration, dependency management and built-in Git support. | - | 1 | 2026-11-16 |
@@ -72,11 +74,11 @@ Welcome! This repository is a live directory of my **public GitHub repositories*
 
 ### Random Note of the Day
 
-> Failure is just another step toward success.
+> A little improvement every day adds up.
 
 ---
 
-*Last synchronized: 04-12-2026 12:44 WIB*
+*Last synchronized: 05-12-2026 21:00 WIB*
 <!-- REPOSITORIES:END -->
 
 ---
